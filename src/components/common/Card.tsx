@@ -1,4 +1,5 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
+import { createPortal } from 'react-dom';
 import { Link } from 'react-router-dom';
 
 interface CardProps {
@@ -25,6 +26,21 @@ function Card({
     meta,
 }: CardProps): React.ReactElement {
     const [expanded, setExpanded] = useState(false);
+    const [imgOpen, setImgOpen] = useState(false);
+
+    useEffect(() => {
+        if (!imgOpen) return;
+        const onKey = (e: KeyboardEvent) => {
+            if (e.key === 'Escape') setImgOpen(false);
+        };
+        const prevOverflow = document.body.style.overflow;
+        document.body.style.overflow = 'hidden';
+        document.addEventListener('keydown', onKey);
+        return () => {
+            document.body.style.overflow = prevOverflow;
+            document.removeEventListener('keydown', onKey);
+        };
+    }, [imgOpen]);
 
     let titleContent: React.ReactNode = title;
     if (to) {
@@ -65,11 +81,44 @@ function Card({
                 )}
             </div>
             {imgsrc && (
-                <img
-                    className="custom-card-img"
-                    src={imgsrc}
-                    alt={alt || title}
-                />
+                <button
+                    type="button"
+                    className="custom-card-img-btn"
+                    onClick={() => setImgOpen(true)}
+                    aria-label={`Expand image: ${alt || title}`}
+                >
+                    <img
+                        className="custom-card-img"
+                        src={imgsrc}
+                        alt={alt || title}
+                    />
+                </button>
+            )}
+            {imgOpen && imgsrc && createPortal(
+                <div
+                    className="img-modal-backdrop"
+                    role="dialog"
+                    aria-modal="true"
+                    aria-label={alt || title}
+                    onClick={() => setImgOpen(false)}
+                >
+                    <button
+                        type="button"
+                        className="img-modal-close"
+                        onClick={() => setImgOpen(false)}
+                        aria-label="Close image"
+                        autoFocus
+                    >
+                        ×
+                    </button>
+                    <img
+                        className="img-modal-img"
+                        src={imgsrc}
+                        alt={alt || title}
+                        onClick={e => e.stopPropagation()}
+                    />
+                </div>,
+                document.body
             )}
         </div>
     );

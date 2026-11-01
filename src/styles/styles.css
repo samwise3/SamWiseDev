@@ -344,6 +344,84 @@ em {
   background: var(--surface-raised);
 }
 
+.custom-card-img-btn {
+  flex-shrink: 0;
+  padding: 0;
+  border: none;
+  background: none;
+  border-radius: var(--radius-sm);
+  cursor: zoom-in;
+  transition: opacity 0.15s ease, transform 0.15s ease;
+}
+
+.custom-card-img-btn:hover {
+  opacity: 0.85;
+}
+
+.custom-card-img-btn:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.custom-card-img-btn .custom-card-img {
+  display: block;
+}
+
+.img-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  background: rgba(0, 0, 0, 0.85);
+  cursor: zoom-out;
+  animation: img-modal-fade 0.15s ease;
+}
+
+.img-modal-img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  cursor: default;
+  animation: img-modal-zoom 0.2s ease;
+}
+
+.img-modal-close {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  width: 2.5rem;
+  height: 2.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--border-strong);
+  border-radius: 50%;
+  background: var(--surface-raised);
+  color: var(--text);
+  font-size: 1.5rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.img-modal-close:hover {
+  color: var(--accent-strong);
+}
+
+@keyframes img-modal-fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes img-modal-zoom {
+  from { transform: scale(0.95); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
 .card-meta {
   display: flex;
   flex-wrap: wrap;
@@ -650,6 +728,10 @@ em {
   .custom-card {
     flex-direction: column-reverse;
     gap: 1rem;
+  }
+
+  .custom-card-img-btn {
+    width: 100%;
   }
 
   .custom-card-img {

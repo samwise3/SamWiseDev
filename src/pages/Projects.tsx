@@ -6,6 +6,16 @@ import '../styles/styles.css';
 
 const projects = [
     {
+        title: "Finance Tracker and Budgeting Application",
+        description: "An application meant to serve as a transaction tracker and budgeting tool.",
+        longDescription: "This project was created using React for the frontend, supabase for data storage, netlify for deployment, and claude code for development" +
+            "It has Oauth implemented with Clerk and utilizes Plaid to connect their financial accounts (but this currently only has sandbox capabilities." +
+            "It tracks overall budgeting goals, investment & expenditure tracking, and clean UI designs. It utilizes file uploads with dynamic mapping to improve usability.",
+        src: 'https://walletwise.live/',
+        tags: ["React", "API Integration", "Clerk Oauth", "Plaid", "Netlify", "Supabase", "Claude Code"]
+
+    },
+    {
         title: 'Regex Escape Room',
         description: 'A fun and interactive way to learn about regular expressions through a virtual escape room.',
         longDescription: 'This project uses React, TypeScript, and Netlify. It features multiple puzzles to give users practice with regex expression for data forensics.' +
@@ -27,6 +37,7 @@ const projects = [
         tags: ["React", "API Integration", "Data Visualization"]
 
     }
+    
 ]
 
 
