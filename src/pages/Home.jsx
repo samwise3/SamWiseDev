@@ -23,10 +23,10 @@ function Home() {
           This interdisciplinary background has given me a unique perspective on how technology can drive meaningful change. I'm 
           particularly interested in sustainability and renewable energy, having studied sustainable development through UVA's <em>Odyssey 
           Through the Anthropocene</em> program and analyzed renewable energy companies like NextEra Energy through my involvement in the club, <em>Smart Women's Securities</em>.</p>
-          <p>Last summer, I had the opportunity to intern at Liberty Mutual in their Boston office. As a member of their TechStart program, I worked on 
+          <p>In the summer of 2025, I had the opportunity to intern at Liberty Mutual in their Boston office. As a member of their TechStart program, I worked on 
           an agile-development team, completing full-stack deliverables using Javascript, React, and GitHub Actions. It was a fantastic way to gain insight
           into the life cycle of a software product and experience the role of a software engineer. I was able to participate in ceremonies, demoing the
-          work I completed, and collaborated with other interns to compete in the program's hackathon. I am excited to return as a full-time software engineer starting July 2026.
+          work I completed, and collaborated with other interns to compete in the program's hackathon. I returned full-time in July 2026 as a Technology Associate, where I build full-stack web applications.
           </p>
           <p>During my time at school, my involvement with extracurriculars like the <em>Google Developers Club</em> and work as a Project Consultant at <em>Enactus</em>, I continue to build both my 
           technical expertise and practical experience in implementing sustainable solutions and collaborating on diverse teams. My time as a member

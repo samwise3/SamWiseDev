@@ -39,12 +39,10 @@ GPA: 3.789/4.0
 - Designed a statement importer that detects header rows, auto-matches columns, remembers mappings per file layout, handles sign and date-format differences between banks, and skips duplicate transactions
 - Secured user data with Clerk authentication and Postgres row-level security in Supabase, and kept Plaid secrets server-side in Supabase Edge Functions for account linking, transaction sync, balances, and liabilities
 
-**Astronomy Dashboard** | *In progress*
-- Building a space dashboard on NASA's open APIs, with planned location-based alerts that let users subscribe to space events happening near them
-<!-- TODO: add tech stack and a concrete feature or result -->
-
-**Workout Programmer**
-<!-- TODO: add a 1–2 line description -->
+**Just Wing It** | Next.js, TypeScript, Clerk, Turso (SQLite), Drizzle ORM | [just-wing-it.netlify.app](https://just-wing-it.netlify.app/)
+- Built a full-stack travel reservation manager that keeps airlines, flight and confirmation numbers, and dates in one place, with trip search, airline filtering, and a calendar view
+- Modeled flight times as UTC instants paired with each airport's time zone, so itineraries sort correctly while displaying the local times travelers see on their boarding passes
+- Protected user data with Clerk authentication, per-user ownership checks on trip reads and writes, and server-side input validation with Zod
 
 ---
 
@@ -52,7 +50,8 @@ GPA: 3.789/4.0
 
 **Women in Computer Science** — Charlottesville, VA
 *Mentor* | December 2023 – December 2024
-<!-- TODO: this bullet duplicated the Delta Gamma one; replace with your mentoring work -->
+
+- Mentored underclassmen in CS course planning, career preparation, and professional development through advising sessions
 
 **Enactus at UVA** — Charlottesville, VA
 *Project Consultant* | September 2023 – May 2026

@@ -6,6 +6,16 @@ import '../styles/styles.css';
 
 const projects = [
     {
+        title: "Just Wing It",
+        description: "A travel reservation management system that keeps all of your travel plans in one centralized location.",
+        longDescription: "Confirmation numbers, airlines, and dates all live in one place, so there's no need to dig through your email or log in to each provider to find them." +
+            " Departure and arrival times are shown in each airport's local time zone, and each user signs in to see only their own trips." +
+            " It was built with Next.js and TypeScript, uses Clerk for authentication, stores data in Turso (SQLite) through Drizzle ORM, and is deployed on Netlify.",
+        src: 'https://just-wing-it.netlify.app/',
+        github: 'https://github.com/samwise3/just-wing-it',
+        tags: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Clerk", "Turso", "Drizzle ORM", "Netlify"]
+    },
+    {
         title: "Finance Tracker and Budgeting Application",
         description: "An application meant to serve as a transaction tracker and budgeting tool.",
         longDescription: "This project was created using React for the frontend, supabase for data storage, netlify for deployment, and claude code for development" +
@@ -63,6 +73,9 @@ function Projects() {
                             alt={project.alt}
                             tags={project.tags}
                             longDescription={project.longDescription}
+                            meta={project.github && (
+                                <a href={project.github} target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                            )}
                         />
                     ))}
                 </div>

@@ -1,6 +1,6 @@
 ## Samantha Wise Brooks
 
-(619) 246-3471  |  samanthawisebrooks@gmail.com  |  linkedin.com/in/samanthawbrooks  |  github.com/samwise3  |  samwisebrooks.dev
+samanthawisebrooks@gmail.com  |  linkedin.com/in/samanthawbrooks  |  github.com/samwise3  |  samwisebrooks.dev
 
 ---
 
