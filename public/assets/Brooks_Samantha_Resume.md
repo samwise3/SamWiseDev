@@ -1,6 +1,6 @@
 # Samantha Wise Brooks
 
-samantha.brooks@libertymutual.com | [linkedin.com/in/samanthawbrooks](https://linkedin.com/in/samanthawbrooks) | [github.com/samwise3](https://github.com/samwise3) | [samwisebrooks.dev](https://samwisebrooks.dev)
+samanthawisebrooks@gmail.com | [linkedin.com/in/samanthawbrooks](https://linkedin.com/in/samanthawbrooks) | [github.com/samwise3](https://github.com/samwise3) | [samwisebrooks.dev](https://samwisebrooks.dev)
 
 ---
 

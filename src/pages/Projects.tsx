@@ -13,7 +13,7 @@ const projects = [
             " It was built with Next.js and TypeScript, uses Clerk for authentication, stores data in Turso (SQLite) through Drizzle ORM, and is deployed on Netlify.",
         src: 'https://just-wing-it.netlify.app/',
         github: 'https://github.com/samwise3/just-wing-it',
-        tags: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Clerk", "Turso", "Drizzle ORM", "Netlify"]
+        tags: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Clerk", "Turso", "Drizzle ORM", "Netlify", "Claude Code"]
     },
     {
         title: "Finance Tracker and Budgeting Application",

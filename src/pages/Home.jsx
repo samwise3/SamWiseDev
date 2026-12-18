@@ -1,11 +1,13 @@
 import Footer from '../components/ui/Footer';
 import Header from '../components/ui/Header';
+import BubbleIntro from '../components/ui/BubbleIntro';
 import '../styles/styles.css';
 import { Link } from 'react-router-dom';
 
 function Home() {
   return (
     <div className="page-container">
+      <BubbleIntro />
       <Header />
 
       <main className="page-main">
