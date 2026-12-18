@@ -4,7 +4,7 @@ import Header from '../components/ui/Header';
 import '../styles/styles.css';
 import ReactMarkdown from 'react-markdown';
 
-const resumePath = '/assets/Resume.md'; 
+const resumePath = '/assets/Brooks_Samantha_Resume.md'; 
 
 function Resume() {
   const [markdown, setMarkdown] = useState('');
